@@ -1,0 +1,23 @@
+[
+  {
+    "id": "t1",
+    "name": "Anjali Rai",
+    "role": "Founder, ShopNest",
+    "quote": "Bishwas rebuilt our checkout flow in two weeks and cut cart abandonment noticeably. Communication was clear at every step.",
+    "rating": 5
+  },
+  {
+    "id": "t2",
+    "name": "Marcus Webb",
+    "role": "CTO, DevBoard",
+    "quote": "Clean API design, solid test coverage, and he actually documents his work. Rare combination for a freelancer.",
+    "rating": 5
+  },
+  {
+    "id": "t3",
+    "name": "Priya Shah",
+    "role": "Product Lead, ChatFlow",
+    "quote": "The real-time chat feature he shipped handled our launch traffic without a hiccup. Would hire again.",
+    "rating": 5
+  }
+]
